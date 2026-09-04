@@ -1,1 +1,4 @@
-Welcome to the injamamulhaquebd.github.io wiki!
+Hi, I'm Md Injamam UL Haque
+IT Technician | IT Help Desk Specialist
+
+Experienced IT Technician with 9+ years of hands-on experience in IT support, desktop troubleshooting, hardware, software, and networking. Skilled in diagnosing technical issues and providing reliable solutions for end users. Experienced in Windows systems, computer hardware, printers, LAN/WAN, and network troubleshooting. Certified in CompTIA A+ and CompTIA Network+, with additional networking training. I enjoy solving technical problems and ensuring systems operate smoothly and efficiently. My approach is based on discipline, attention to detail, continuous learning, and quality service. Currently seeking an international IT support opportunity where I can apply my experience, grow professionally, and contribute to a reliable IT environment.
